@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+a:link {
+  color: rgb(12, 12, 75);
+  background-color: transparent;
+  text-decoration: none;
+  font-size: 0.9em;
+}
+
+.container {
+  background: #f8eec8;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  padding: 60px 50px;
+  margin: 120px 120px;
+}
+
+.section-content {
+  margin: 0 0 0.5em;
+  line-height: 1.5;
+  font-size: 1.4em;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: rgb(0, 0, 0);
+}
+.chapter-title {
+  font-size: 2em;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--chapter-color);
+  margin-bottom: 3px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--chapter-color);
+  font-variant: small-caps;
+  letter-spacing: 1px;
+}
+.main-title {
+  font-size: 2.5em;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.subtitle {
+  font-size: 1.5em;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  color: var(--accent-color);
+  font-style: italic;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.author {
+  font-size: 1.4em;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--text-color);
+  margin-bottom: 10px;
+
+  font-variant: small-caps;
+  letter-spacing: 1px;
+}
+
+.translator-note {
+  font-size: 1.5em;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: var(--accent-color);
+  font-style: italic;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .container {
+    padding: 30px 25px;
+    margin: 0px;
+  }
+
+  .main-title {
+    font-size: 2.5em;
+  }
+
+  .subtitle {
+    font-size: 1.4em;
+  }
+
+  .chapter-title {
+    font-size: 1.8em;
+  }
+}
+
+@media print {
+  body {
+    background: white;
+    max-width: none;
+    padding: 0;
+  }
+
+  .container {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .chapter {
+    page-break-before: always;
+  }
+}
